@@ -9,7 +9,7 @@ YOLO 모델을 Raspberry Pi5에서 실행하는 보행 보조 장치와 PLC 병�
 
 설계부터 구현, 디버깅까지 어느 단계도 가볍게 넘기지 않습니다.
 
-**[포트폴리오 ↗](https://sditr0414.github.io/)**
+**[포트폴리오 사이트 ↗](https://sditr0414.github.io/)**
 
 ---
 
